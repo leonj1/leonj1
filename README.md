@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I'm Jose Leon
 
-<!--
-**leonj1/leonj1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer building reliable systems in **TypeScript**, **Rust**, and **Go**—focused on shipping fast and iterating in small steps.
 
-Here are some ideas to get you started:
+- **Website:** [josemleon.com](https://www.josemleon.com)
+- **Writing:** [leonj1.substack.com](https://leonj1.substack.com)
+- **LinkedIn:** [linkedin.com/in/josemleon](https://www.linkedin.com/in/josemleon/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Selected Projects
+- [**determined**](https://github.com/leonj1/determined) — Go orchestrator that loops an AI coding tool until the work is done
+- [**nighthawk**](https://github.com/leonj1/nighthawk) — Platform status page
+- [**josemleon.com**](https://github.com/leonj1/josemleon.com) — Personal site and engineering notes
+
+
+
+
+
+
+
+
+
